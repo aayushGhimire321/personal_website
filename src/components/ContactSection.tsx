@@ -221,7 +221,9 @@ export const ContactSection: React.FC = () => {
                   }`}
                 >
                   <Linkedin className="w-3.5 h-3.5 text-blue-500" />
-                  linkedin.com/in/aayush-ghimire-209119217
+                   linkedin.com/in/aayush-ghimire-495066454
+
+
                   <ArrowUpRight className="w-3 h-3 opacity-60 print:hidden" />
                 </a>
               </div>
