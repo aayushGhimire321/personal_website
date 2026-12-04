@@ -106,7 +106,7 @@ export const PERSONAL_INFO = {
   education: "BSc (Hons) in Information Technology – Coventry University, England, UK",
   availability: "Mid Level · Freelance, Strategic Consulting & Full-time",
   socials: {
-    linkedin: "https://www.linkedin.com/in/aayush-ghimire-209119217/",
+    linkedin: "https://www.linkedin.com/in/aayush-ghimire-495066454/",
     instagram: "https://www.instagram.com/aayush4599/",
     facebook: "https://www.facebook.com/aayush.ghimire.18/",
   },
